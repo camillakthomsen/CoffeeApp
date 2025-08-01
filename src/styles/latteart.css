@@ -1,0 +1,37 @@
+.container{
+    text-align: center;
+    background-color: #f4ede6;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #5a4033;
+    margin-bottom: 20px;
+}
+
+@keyframes wobble {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(2deg); }
+    75% { transform: rotate(-2deg); }
+  }  
+  
+  .latteart-image {
+    width: 150px;
+    height: auto;
+    animation: wobble 2s infinite ease-in-out;
+    display: block;
+    margin: auto;
+  }
+  
+
+.enjoy-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #5a4033;
+    margin-top: 20px;
+}

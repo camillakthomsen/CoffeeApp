@@ -1,0 +1,38 @@
+.containeresp {
+    text-align: center;
+    background-color: #f4ede6;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+}
+
+.titleesp {
+    font-size: 20px;
+    font-weight: bold;
+    color: #5a4033;
+    margin-bottom: 20px;
+}
+
+
+
+.buttonesp {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #d9c5b2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.buttonesp:hover {
+    background-color: #c4ab98;
+}
+
+.espresso-image {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
